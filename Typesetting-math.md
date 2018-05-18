@@ -1,0 +1,76 @@
+
+# Typesetting math
+
+Here is a collection of information, mostly sources and summaries, hopefully helpful for clarifying common interrogations. Most (all) of them are **opinion-based**, therefore the suggestions below are not DOs and DON'Ts but rather *COULDs* and *SHOULDN'T*s.
+
+## Spacing
+
+The following text is a citation (*i.e.* a shameless copy) of the excellent [Gonzalo Medina's answer on stackexchange](https://tex.stackexchange.com/a/25861/153854). Follow the link for LaTeX examples and discussions.
+
+> The classic *Mathematics into Type*, by Ellen Swanson (the AMS has made a PDF copy available [`here`](ftp://ftp.ams.org/pub/author-info/documentation/howto/mit-2.pdf)), gives a good explanation (Section **3.1 SPACING BETWEEN SYMBOLS IN MATHEMATICS**) of when to use no space, thin space, thick space, em quad and two-em quad in math mode. A brief summary:
+> ###### No space
+ - Between two symbols and between a number and the symbol it
+   multiplies.
+ -  Before and after subscripts, superscripts, parentheses, braces,
+   brackets, and vertical rules.
+ -  In expressions in the subscript or superscript.
+> ###### Thin space
+ - Before and after symbols used as verbs.
+ - Before and after symbols used as conjunctions.
+ - After, but not before `+`, `-`, `\pm`, `\mp` used as an adjective.
+ - After the commas in sets of symbols, sequences of fractions, and coordinates of points.
+ - Before and after the symbols of integration, summation, product, and
+union.
+ - Before and after functions set in roman type. Exceptions: If any of these functions are preceded or followed by parentheses, braces, brackets, or bars, then the space is eliminated.
+ - Before and after vertical rules appearing singly rather than in pairs; the
+same rule holds for a colon that is used as a mathematical symbol rather
+than as punctuation.
+ - Before back subscripts.
+ - Before and after `ds`, `dx`, and similar combinations of `d` and another symbol following.
+> ###### Thick space
+ - Before the parenthesis in congruences in text.
+ - Before a mathematical condition in text.
+> ###### Em quad
+ - Between a symbolic statement and a verbal expression in displayed expressions.
+ - Around conjunctions.
+> ###### Two-em quad
+ - Between two separate equations or inequalities in the same line.
+ - Between a symbolic statement and a condition on the statement.
+
+
+**Math spacing in LaTeX**
+
+Mathematics spacing is a built-in feature of TeX, so you usually don't have to deal with thin (`\,`) or thick (`\ `) spaces. `\quad` and `\qquad` do have to be added manually.
+
+The spacing of mathematical operators (`\sin`,`\cos`, *etc*.) will be automatically managed. For personal operators, using the AMS command `\DeclareMathOperator` will do the job.
+
+A specific case is the differential "d", feeding [unending debates](https://tex.stackexchange.com/questions/14821/whats-the-proper-way-to-typeset-a-differential-operator) by itself.
+The ISO recommendation implementation can be found [on the repository](https://github.com/texstremists/Document-design/blob/master/Latex/differentialSign.tex) in the form of a `\diff` command that will leave a thin space behind and no space after the d letter, typeset upright.
+
+
+## Fractions
+
+Take a look at [stackexchange thread](https://tex.stackexchange.com/questions/135725/guidelines-for-typesetting-fractions) and [Ellen Swanson's book](ftp://ftp.ams.org/pub/author-info/documentation/howto/mit-2.pdf), page 17. Here's a summary.
+
+Stacked fractions with horizontal lines ($\frac ab$) tend to be systematically used, which can cause problems because of the vertical space it requires: in a paragraph, the line spacing can become ugly.
+For inline text, prefer using the horizontal format $a/b$. It is strongly recommended for exponent fractions: $x^{a/b}$ and not $x^{\frac ab}$.
+Consider also using the exponent version $ab^{-1}$.
+Numerical fractions ($\frac12$) are common enough to be easily recognized in the in-text form $\tfrac12$.
+
+## Typeface
+
+A simple and clear set of rules can be found on [the AMS](https://www.ametsoc.org/ams/index.cfm/publications/authors/journal-and-bams-authors/formatting-and-manuscript-components/mathematical-formulas-units-and-time-and-date/#) website, and this is what people commonly agree with. In short,
+- most quantities are *italic* except those made of multiple characters;
+- operators are typeset in roman (including the [differential operator](https://tex.stackexchange.com/questions/14821/whats-the-proper-way-to-typeset-a-differential-operator)).
+
+In LaTeX, be careful and use `\mathrm{}` or `\text` whenever the entity is made of multiple characters. $\sin x$ is clearer (and looks better) than $sin\,x$.
+
+
+## Punctuation
+It is often that equations are displayed without punctuation.
+[Physical review style and notation guide](https://forms.aps.org/author/styleguide.pdf) suggest that:
+>Even though displayed math is separated by space from
+the running text **it still is a part of that text** and needs to
+be punctuated accordingly.
+
+That makes sense.
