@@ -52,10 +52,10 @@ The ISO recommendation implementation can be found [on the repository](https://g
 
 Take a look at [stackexchange thread](https://tex.stackexchange.com/questions/135725/guidelines-for-typesetting-fractions) and [Ellen Swanson's book](ftp://ftp.ams.org/pub/author-info/documentation/howto/mit-2.pdf), page 17. Here's a summary.
 
-Stacked fractions with horizontal lines ($\frac ab$) tend to be systematically used, which can cause problems because of the vertical space it requires: in a paragraph, the line spacing can become ugly.
-For inline text, prefer using the horizontal format $a/b$. It is strongly recommended for exponent fractions: $x^{a/b}$ and not $x^{\frac ab}$.
-Consider also using the exponent version $ab^{-1}$.
-Numerical fractions ($\frac12$) are common enough to be easily recognized in the in-text form $\tfrac12$.
+Stacked fractions with horizontal lines (`$\frac ab$`) tend to be systematically used, which can cause problems because of the vertical space it requires: in a paragraph, the line spacing can become ugly.
+For inline text, prefer using the horizontal format $a/b$. It is strongly recommended for exponent fractions: `$x^{a/b}$` and not `$x^{\frac ab}$`.
+Consider also using the exponent version `$ab^{-1}$`.
+Numerical fractions (`$\frac 12$`) are common enough to be easily recognized in the in-text form `$\tfrac 12$`.
 
 ## Typeface
 
