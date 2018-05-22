@@ -61,10 +61,17 @@ Numerical fractions (`$\frac 12$`) are common enough to be easily recognized in 
 
 A simple and clear set of rules can be found on [the AMS](https://www.ametsoc.org/ams/index.cfm/publications/authors/journal-and-bams-authors/formatting-and-manuscript-components/mathematical-formulas-units-and-time-and-date/#) website, and this is what people commonly agree with. In short,
 - most quantities are *italic* except those made of multiple characters;
-- operators are typeset in roman (including the [differential operator](https://tex.stackexchange.com/questions/14821/whats-the-proper-way-to-typeset-a-differential-operator)).
+- operators are typeset in roman (including the differential operator, see below).
 
-In LaTeX, be careful and use `\mathrm{}` or `\text` whenever the entity is made of multiple characters. $\sin x$ is clearer (and looks better) than $sin\,x$.
+In LaTeX, be careful and use `\mathrm{}` or `\text{}` whenever the entity is made of multiple characters. $\sin x$ is clearer (and looks better) than $sin\,x$.
 
+### Differential operator definition
+It should be typeset so as to distinguish it from a variable named d, e.g. If math are typeset in italic shape, the most common choice is to typeset it in roman shape.
+We suggest to define \diff in the preamble with
+`\newcommand*{\diff}{\mathop{}\!\mathrm{d}}`,
+then use it as, e.g.
+`$\int_{\Gamma} f(s) \diff s$`.
+Note that `\mathop{}\!` is here to ensure correct spacing [reference needed].
 
 ## Punctuation
 It is often that equations are displayed without punctuation.
