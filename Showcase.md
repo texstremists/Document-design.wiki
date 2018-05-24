@@ -1,0 +1,21 @@
+This is a list of references of beautiful typesetting from (La)TeX. Contributions are welcome.
+
+- Examples on tex.stackexchange:
+ - [general typography](https://tex.stackexchange.com/questions/1319/showcase-of-beautiful-typography-done-in-tex-friends)
+ - [presentations](https://tex.stackexchange.com/questions/105621/beautiful-presentations-done-with-tex-and-related-systems)
+ - [posters](https://tex.stackexchange.com/questions/341/how-to-create-posters-using-latex)
+ - [tables](https://tex.stackexchange.com/questions/112343/beautiful-table-samples)
+ - [scientific pictures](https://tex.stackexchange.com/questions/158668/nice-scientific-pictures-show-off)
+ - [title pages](https://tex.stackexchange.com/questions/85904/showcase-of-beautiful-title-page-done-in-tex)
+- [TUG shocase](https://tug.org/texshowcase/)
+- [Humanities books](http://www.tsengbooks.com/)
+- [LaTeX brochure](http://tug.ctan.org/info/latex-brochure/)
+- Aaron Turon's [thesis](https://people.mpi-sws.org/~turon/turon-thesis.pdf)
+- Nice document about scientific data preentation: parts [1](https://www.doc.govt.nz/documents/science-and-technical/docts32.pdf), [2](https://www.doc.govt.nz/documents/science-and-technical/docts32a.pdf), [3](https://www.doc.govt.nz/documents/science-and-technical/docts32b.pdf) and [4](https://www.doc.govt.nz/documents/science-and-technical/docts32c.pdf)
+
+# LaTeX's eulogy
+Rational arguments in favour of LaTeX. Many are outdated, so feel free to contribute.
+
+- [The beauty of LaTeX](http://nitens.org/taraborelli/latex)
+- [Benefits of LaTeX](http://www.andy-roberts.net/writing/latex/benefits)
+- [Word Processors: Stupid and Inefficient](http://ricardo.ecn.wfu.edu/~cottrell/wp.html)
