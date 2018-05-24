@@ -11,7 +11,7 @@ This is a list of references of beautiful typesetting from (La)TeX. Contribution
 - [Humanities books](http://www.tsengbooks.com/)
 - [LaTeX brochure](http://tug.ctan.org/info/latex-brochure/)
 - Aaron Turon's [thesis](https://people.mpi-sws.org/~turon/turon-thesis.pdf)
-- Nice document about scientific data preentation: parts [1](https://www.doc.govt.nz/documents/science-and-technical/docts32.pdf), [2](https://www.doc.govt.nz/documents/science-and-technical/docts32a.pdf), [3](https://www.doc.govt.nz/documents/science-and-technical/docts32b.pdf) and [4](https://www.doc.govt.nz/documents/science-and-technical/docts32c.pdf)
+- Nice document about scientific data presentation: parts [1](https://www.doc.govt.nz/documents/science-and-technical/docts32.pdf), [2](https://www.doc.govt.nz/documents/science-and-technical/docts32a.pdf), [3](https://www.doc.govt.nz/documents/science-and-technical/docts32b.pdf) and [4](https://www.doc.govt.nz/documents/science-and-technical/docts32c.pdf)
 
 # LaTeX's eulogy
 Rational arguments in favour of LaTeX. Many are outdated, so feel free to contribute.

@@ -27,3 +27,33 @@ This blog post explains why: http://pbelmans.ncag.info/blog/2011/02/20/why-latex
 [label-print](https://github.com/texstremists/Document-design/tree/master/Latex/labelPrint): a LaTeX template for printing neat labels with custom size.
 
 
+# Submitting with biblatex
+With (natbib+)bibtex, the content of the .bbl file can be copied into the .tex before submission. This prevent any mishap with bibliography compilation.
+This is all the more relevant with biblatex+biber, since it is rarely supported by journals.
+To do the same with this combination, use the following code ([source](https://tex.stackexchange.com/questions/12175/biblatex-submitting-to-a-journal)).
+
+\documentclass{...}
+...
+\usepackage[style=numeric-verb]{biblatex}% change it for your needs 
+\addbibressource{examples}
+%-------------- start insert modified commands ------------------
+\makeatletter
+\def\blx@bblfile@biber{%
+  \blx@secinit
+  \begingroup
+  \blx@bblstart
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%
+%% copy here the contents of the created bbl file
+%
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+  \blx@bblend
+  \endgroup
+  \csnumgdef{blx@labelnumber@\the\c@refsection}{0}}
+\makeatother
+%-------------- end insert modified commands ------------------
+...
+\begin{document}
+...
+\printbibliography
+\end{document}
