@@ -24,3 +24,12 @@ Some advices specific to source code editing. These may change your workflow som
 - Write only one sentence per line: this makes version comparisons (e.g. from version control) easier to read.
 
 See also answers to [this question](https://tex.stackexchange.com/questions/40775/are-there-any-coding-style-guidelines-for-latex) on tex.stackexchange.
+
+# Remove unused references
+[checkcite](https://ctan.org/pkg/checkcites) is a useful program to detect unused or undefined bibliography references. It is distributed in both MiKTeX and TeX Live. Its utilisation is very simple, and you can display a short help with
+`checkcites -h`
+Here is its basic use for myfile.tex and BibTeX (to be run from the same directory):
+`checkcites myfile`
+If you processed your .bib file with Biber, use instead:
+`checkcites -b biber myfile`
+N.B. Your document must be compiled, since checkcites relies on myfile.aux or myfile.bcf. For more details, see its manual: either on [CTAN](http://mirrors.standaloneinstaller.com/ctan/support/checkcites/checkcites-doc.pdf) or with `texdoc checkcites`.
