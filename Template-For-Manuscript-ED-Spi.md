@@ -28,7 +28,7 @@ Exemple of input line (Input_TemplateECN)
 
 'direcThese{Prénom Nom}{Fonction et établissement}'
 
-You will need simply to change theinformations.
+You will need simply to change the informations.
 
 It's a progress version, but normally it's working find!
 
