@@ -32,6 +32,7 @@ With (natbib+)bibtex, the content of the .bbl file can be copied into the .tex b
 This is all the more relevant with biblatex+biber, since it is rarely supported by journals.
 To do the same with this combination, use the following code ([source](https://tex.stackexchange.com/questions/12175/biblatex-submitting-to-a-journal)).
 
+```
 \documentclass{...}
 ...
 \usepackage[style=numeric-verb]{biblatex}% change it for your needs 
@@ -57,3 +58,4 @@ To do the same with this combination, use the following code ([source](https://t
 ...
 \printbibliography
 \end{document}
+```
