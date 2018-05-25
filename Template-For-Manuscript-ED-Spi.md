@@ -1,6 +1,6 @@
 Here a proposition for the new manuscript template.
 
-It's separate in4 files:
+It's separate in 4 files:
 
 - Preambule: list of package required
 
@@ -12,7 +12,7 @@ It's separate in4 files:
 
 Some particularity:
 
-- be careful with picture repertory (you will maybe need to change de directory if you change the filesorganisation),
+- be careful with picture repertory (you will maybe need to change de directory if you change the files organisation),
 
 Example extract from Funct_TemplateECN:
 
