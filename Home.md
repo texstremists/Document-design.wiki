@@ -1,8 +1,37 @@
 Welcome to the Document-design wiki!
 
 
-# General typsetting
-- [Typesetting mathematics](https://github.com/texstremists/Document-design/wiki/Typesetting-math)
+# General typesetting
+A whole page is dedicated to [typesetting mathematics](https://github.com/texstremists/Document-design/wiki/Typesetting-math).
+
+## Typesetting scientific quantities
+This applies to units, numbers and such. The main rules are summarised in the [NIST rules and style conventions](https://physics.nist.gov/cuu/Units/checklist.html).
+
+The LaTeX reference for such typesetting is the [siunitx](https://ctan.org/pkg/siunitx) package. Its manual is worth reading, and even someone not using LaTeX will find there important guidelines for correct typesetting. Below are listed its main features.
+- `\SI` macro for quantity+unit. E.g. `\SI{54.57}{\kilo\joule\per\cubic\metre}`. See also `\SIlist` and `\SIrange`.
+- `\si` macro for unit alone. E.g. `values are in \si{\kilo\joule\per\cubic\metre}`.
+- `\num` macro for quantities alone. E.g. `\num{8.47e-1+-.1}`. See also `\numlist` and `\numrange`.
+- `S` column type for proper alignment in tabular with different number of figures. E.g. to align in a same column 9.686, -102.1 and 23x10^-4.
+Its manual is well-designed for impatient readers, and rife with examples.
+
+## Accessing text width in LaTeX
+Lengths related to page layout can be accessed through macros, e.g. `\paperheight`; see the [wikibook](https://en.wikibooks.org/wiki/LaTeX/Page_Layout) for a list. Text width is a complex one because columns, lists, etc. may change it throughout a document. Here is a summary of the most useful lengths:
+- `\paperwidth`: page width, invariable;
+- `\textwidth`: total width of the text area (i.e. page width minus the side margins);
+- `\columnwidth`: width of the current column;
+- `\linewidth`: width of the current line.
+The latter one is the most variable and thus is what should generally be used to access local text width (e.g. for float size).
+
+Most of this section is adapted from [this answer](https://tex.stackexchange.com/a/17085) on tex.stackexchange. [This other one](https://tex.stackexchange.com/a/16956) provides a more detailed explanation (e.g. `minipage` influence).
+
+## Abbreviation spacing issue
+This is about spacing issues; for general typesetting of abbreviations, see the [acronym](https://ctan.org/pkg/acronym) package.
+
+[Work in progress]
+
+[//]: # (https://english.stackexchange.com/a/8383)
+[//]: # (http://grammar.ccc.commnet.edu/grammar/abbreviations.htm)
+
 
 # Presentation slides
 

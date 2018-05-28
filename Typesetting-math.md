@@ -82,3 +82,8 @@ the running text **it still is a part of that text** and needs to
 be punctuated accordingly.
 
 That makes sense.
+
+## Bold series
+This is a recurrent issue. According to [this](https://tex.stackexchange.com/a/596) and the documentation of the [amsbsy](https://ctan.org/pkg/amsbsy) package, the recommended way is to use the `\pmb` macro from the [bm](https://ctan.org/pkg/bm) package; e.g. `v_x\pmb{e}_x`.
+
+N.b. the above applies motly to `latex` and `pdflatex` engines. With `xelatex` and `lualatex`, the [unicode-math](https://ctan.org/pkg/unicode-math) package provide better option, such as `\symbf`. See its documentation for more details.
