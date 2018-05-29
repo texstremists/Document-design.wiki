@@ -29,6 +29,7 @@ These are packages which require learning but provide great features definitely 
 - it does not affect your document; 
 - compatibility issue (e.g. with a journal); 
 - you do not have time to learn it (yet).
+
 [Explanations pending]
 
 - [tikz](https://ctan.org/pkg/tikz) and [pgfplots](https://ctan.org/pkg/pgfplots)
@@ -48,7 +49,7 @@ Some advices specific to source code editing. These may change your workflow som
 
 See also answers to [this question](https://tex.stackexchange.com/questions/40775/are-there-any-coding-style-guidelines-for-latex) on tex.stackexchange.
 
-# Remove unused references
+# Detect unused references
 [checkcite](https://ctan.org/pkg/checkcites) is a useful program to detect unused or undefined bibliography references. It is distributed in both MiKTeX and TeX Live. Its utilisation is very simple, and you can display a short help with
 `checkcites -h`
 Here is its basic use for myfile.tex and BibTeX (to be run from the same directory):
@@ -56,3 +57,16 @@ Here is its basic use for myfile.tex and BibTeX (to be run from the same directo
 If you processed your .bib file with Biber, use instead:
 `checkcites -b biber myfile`
 N.B. Your document must be compiled, since checkcites relies on myfile.aux or myfile.bcf. For more details, see its manual: either on [CTAN](http://mirrors.standaloneinstaller.com/ctan/support/checkcites/checkcites-doc.pdf) or with `texdoc checkcites`.
+
+# Check LaTeX code
+
+[chktex](https://ctan.org/pkg/chktex) is a program to check various errors in a LaTeX document. It is distributed by CTAN and available in both MiKTeX and TeX Live. Here are some examples of reported errors, taken from its [documentation](http://www.nongnu.org/chktex/ChkTeX.pdf):
+- bad spacing after abbreviations (see [Abbreviation spacing issues](https://github.com/texstremists/Document-design/wiki#abbreviation-spacing-issue));
+- mathematical operators typeset as variables (e.g. $sin x$ instead of $\sin x$);
+- use of TEX primitives where LaTeX equivalents are available and recommended.
+
+Basic usage on `file.tex`: run in a command line from the same directory
+```
+chktex file.tex
+```
+There are many customisation options detailed in the documentation, mostly about which mistakes to report and how.

@@ -87,3 +87,17 @@ That makes sense.
 This is a recurrent issue. According to [this](https://tex.stackexchange.com/a/596) and the documentation of the [amsbsy](https://ctan.org/pkg/amsbsy) package, the recommended way is to use the `\pmb` macro from the [bm](https://ctan.org/pkg/bm) package; e.g. `v_x\pmb{e}_x`.
 
 N.b. the above applies motly to `latex` and `pdflatex` engines. With `xelatex` and `lualatex`, the [unicode-math](https://ctan.org/pkg/unicode-math) package provide better option, such as `\symbf`. See its documentation for more details.
+
+## Clever equation numeration
+
+To remove numerotation on equations not referred to in the document, use [mathtools's](https://ctan.org/pkg/mathtools) `showonlyrefs` option:
+```
+\usepackage[showonlyrefs]{mathtools}
+```
+or
+```
+\usepackage{mathtools}
+\mathtoolsset{showonlyrefs}
+```
+
+Should you encounter compatibility issues (e.g. with [cleveref](https://ctan.org/pkg/cleveref)), an alternative is the [autonum](https://ctan.org/pkg/autonum) package. N.b. this package removes starred display math environments such as `align*`.
