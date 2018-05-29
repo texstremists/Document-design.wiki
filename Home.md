@@ -113,7 +113,7 @@ This solution is deemed less robust because `\xspace` addresses a difficult issu
 
 N.b. As illustrated above, you need a different macro for each possible capitalisation of an abbreviation (e.g. \myIe, \myNb, \myPS, etc.).
 
-All of this is illustrated in this [minimal example](), commented and easy to compile.
+All of this is illustrated in this [minimal example](https://github.com/texstremists/Document-design/blob/master/Latex/abbreviation-spacing.tex), commented and easy to compile.
 
 ### Alternatives
 
