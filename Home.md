@@ -70,25 +70,26 @@ The violation of rule 1, in case 1, is the most straightforward to handle: the m
 ```
 I have never been to the USA\@. This is too expensive a trip.
 ```
-No automation is possible since there is no simple, reliable way to programmatically decide whether such period ends a sentence.
+This solution is explained in detail in [this answer](https://tex.stackexchange.com/a/55112). No automation is possible since there is no simple, reliable way to programmatically decide whether such period ends a sentence.
 
 The violation of rule 2, in case 2, also has a straightforward solution, but there are possibilites for automated fixes as well (because the number of abbreviations is limited). The straightforward, manual solution is the macro `\ ` (backslash followed by a space), which inserts an inter-word space. E.g. write
 ```
 As a consequence of case 2, e.g.\ the sentence [...] rule 2.
 ```
+See [this answer](https://tex.stackexchange.com/a/2236) for reference. The surrounding discussion provide insights into other solutions, which are detailed below.
 
 What follows discusses options for a systematic fix of the latter issue, i.e. a macro to be used in lieu of the abbreviation, with automatic clever spacing (e.g. `[...] case 2, \myeg{} the sentence [...]`). Here are the requirements to meet:
 1. if the macro is followed by a space, it must be set as an inter-word space;
 2. if the macro is followed by a punctuation, no space must be inserted;
 3. if the macro is followed by a period, rule 3 must be enforced.
 
-The key macro here is `\@`: it inserts an inter-word space _unless followed by a punctuation_. Therefore, the macro
+The key macro here is `\@`: it inserts an inter-word space _unless followed by a punctuation_. See [this answer](https://tex.stackexchange.com/a/116530/162795) for a lengthier explanation. Therefore, the macro
 ```
 \newcommand{\myeg}{e.g.\@}
 ```
 meets requirements 1 and 2.
 
-To meet requirement 3, the macro `\ifnextchar{}{}{}` is sufficient for a semi-automated solution. This macro's arguments follow the structure if-then-else. Define
+To meet requirement 3, the macro `\ifnextchar{}{}{}` is sufficient for a semi-automated solution. This macro is explained in depth in [this answer](https://tex.stackexchange.com/a/57790/162795). Its arguments follow the structure if-then-else. Define
 ```
 \newcommand{\myeg}{e.g\ifnextchar{.}{}{.\@}}
 \newcommand{\myEg}{E.g\ifnextchar{.}{}{.\@}}
@@ -109,7 +110,7 @@ would allow the homogeneous syntax
 ```
 Since the latin abbreviation \myeg stands for ``for example'', you may begin or end a sentence with it. \myEg, I began this sentence with \myeg. This is a new sentence.
 ```
-This solution is deemed less robust because `\xspace` addresses a difficult issue and has been known to be wrong. For an explanation from its author, see [this answer](https://tex.stackexchange.com/a/86620).
+Credit goes to [this answer](https://tex.stackexchange.com/a/15017).This solution is deemed less robust because `\xspace` addresses a difficult issue and has been known to be wrong. For an explanation from its author, see [this answer](https://tex.stackexchange.com/a/86620).
 
 N.b. As illustrated above, you need a different macro for each possible capitalisation of an abbreviation (e.g. \myIe, \myNb, \myPS, etc.).
 
