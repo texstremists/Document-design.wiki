@@ -1,5 +1,5 @@
-[//]: # (This is how you write a comment)
-[//]: # (source: https://stackoverflow.com/a/20885980)
+[//]: # "This is how you write a comment"
+[//]: # "source: https://stackoverflow.com/a/20885980"
 
 Welcome to the Document-design wiki!
 
@@ -15,7 +15,7 @@ The LaTeX reference for such typesetting is the [siunitx](https://ctan.org/pkg/s
 - `\si` macro for unit alone. E.g. `values are in \si{\kilo\joule\per\cubic\metre}`.
 - `\num` macro for quantities alone. E.g. `\num{8.47e-1+-.1}`. See also `\numlist` and `\numrange`.
 - `S` column type for proper alignment in tabular with different number of figures. E.g. to align in a same column 9.686, -102.1 and 23x10^-4.
-Its manual is well-designed for impatient readers, and rife with examples.
+  Its manual is well-designed for impatient readers, and rife with examples.
 
 ## Accessing text width in LaTeX
 Lengths related to page layout can be accessed through macros, e.g. `\paperheight`; see the [wikibook](https://en.wikibooks.org/wiki/LaTeX/Page_Layout) for a list. Text width is a complex one because columns, lists, etc. may change it throughout a document. Here is a summary of the most useful lengths:
@@ -118,6 +118,14 @@ All of this is illustrated in this [minimal example](https://github.com/texstrem
 
 ### Alternatives
 
+## Hyphens and dashes
+
+Put aside bars and swung dash, the hyphen (`-`), en-dash  (`---`) and em-dash  (`---`) should be differentiated and used with care.
+
+Sources: 
+- shallow but efficient: [wikipedia summary](https://en.wikipedia.org/wiki/Wikipedia:Hyphens_and_dashes) and [stackexchange answer](https://english.stackexchange.com/a/2126) to the general question of use 
+- specific case of linking names (e.g. Portevin--Le Châtelier \*wink\*) and compound words: [stackexchange thread](https://tex.stackexchange.com/questions/46216/correct-use-of-hyphen-en-dash-or-em-dash-in-compound-words)
+- exhaustive: [wikipedia page](https://en.wikipedia.org/wiki/Dash#Em_dash)
 
 # Presentation slides
 
