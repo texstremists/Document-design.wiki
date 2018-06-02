@@ -5,16 +5,18 @@ Here is a collection of information, mostly sources and summaries, hopefully hel
 
 ## Spacing
 
+### Typography rules
+
 The following text is a citation (*i.e.* a shameless copy) of the excellent [Gonzalo Medina's answer on stackexchange](https://tex.stackexchange.com/a/25861/153854). Follow the link for LaTeX examples and discussions.
 
 > The classic *Mathematics into Type*, by Ellen Swanson (the AMS has made a PDF copy available [`here`](ftp://ftp.ams.org/pub/author-info/documentation/howto/mit-2.pdf)), gives a good explanation (Section **3.1 SPACING BETWEEN SYMBOLS IN MATHEMATICS**) of when to use no space, thin space, thick space, em quad and two-em quad in math mode. A brief summary:
-> ###### No space
+#### No space
  - Between two symbols and between a number and the symbol it
    multiplies.
  -  Before and after subscripts, superscripts, parentheses, braces,
    brackets, and vertical rules.
  -  In expressions in the subscript or superscript.
-> ###### Thin space
+#### Thin space
  - Before and after symbols used as verbs.
  - Before and after symbols used as conjunctions.
  - After, but not before `+`, `-`, `\pm`, `\mp` used as an adjective.
@@ -27,20 +29,20 @@ same rule holds for a colon that is used as a mathematical symbol rather
 than as punctuation.
  - Before back subscripts.
  - Before and after `ds`, `dx`, and similar combinations of `d` and another symbol following.
-> ###### Thick space
+#### Thick space
  - Before the parenthesis in congruences in text.
  - Before a mathematical condition in text.
-> ###### Em quad
+#### Em quad
  - Between a symbolic statement and a verbal expression in displayed expressions.
  - Around conjunctions.
-> ###### Two-em quad
+#### Two-em quad
  - Between two separate equations or inequalities in the same line.
  - Between a symbolic statement and a condition on the statement.
 
 
-**Math spacing in LaTeX**
+### Math spacing in LaTeX
 
-Mathematics spacing is a built-in feature of TeX, so you usually don't have to deal with thin (`\,`) or thick (`\ `) spaces. `\quad` and `\qquad` do have to be added manually.
+Mathematics spacing is a built-in feature of TeX, so you usually don't have to deal with thin (`\,`) or thick (`\␣`: backslash followed by a space) spaces. `\quad` and `\qquad` do have to be added manually.
 
 The spacing of mathematical operators (`\sin`,`\cos`, *etc*.) will be automatically managed. For personal operators, using the AMS command `\DeclareMathOperator` will do the job.
 
@@ -64,7 +66,7 @@ A simple and clear set of rules can be found on [the AMS](https://www.ametsoc.or
 - most quantities are *italic* except those made of multiple characters;
 - operators are typeset in roman (including the differential operator, see below).
 
-In LaTeX, be careful and use `\mathrm{}` or `\text{}` whenever the entity is made of multiple characters. $\sin x$ is clearer (and looks better) than $sin\,x$.
+In LaTeX, be careful and use `\mathrm{}` or `\text{}` whenever the entity is made of multiple characters. `$\sin x$` is clearer (and looks better) than `$sin\,x$`.
 
 ### Differential operator definition
 It should be typeset so as to distinguish it from a variable named d, e.g. If math are typeset in italic shape, the most common choice is to typeset it in roman shape.

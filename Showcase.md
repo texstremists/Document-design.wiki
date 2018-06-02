@@ -13,6 +13,8 @@ This is a list of references of beautiful typesetting from (La)TeX. Contribution
 - Aaron Turon's [thesis](https://people.mpi-sws.org/~turon/turon-thesis.pdf)
 - Nice document about scientific data presentation: parts [1](https://www.doc.govt.nz/documents/science-and-technical/docts32.pdf), [2](https://www.doc.govt.nz/documents/science-and-technical/docts32a.pdf), [3](https://www.doc.govt.nz/documents/science-and-technical/docts32b.pdf) and [4](https://www.doc.govt.nz/documents/science-and-technical/docts32c.pdf)
 - A beautiful, modern-looking [poster](https://doi.org/10.14293/P2199-8442.1.SOP-MATH.JHXASX.v1)
+- A neat template for [Dungeons & Dragons](https://github.com/evanbergeron/DND-5e-LaTeX-Template) books.
+- [Titlepage examples](https://ctan.org/pkg/titlepages) by Peter Wilson (and their code)
 
 # LaTeX's eulogy
 Rational arguments in favour of LaTeX. Many are outdated, so feel free to contribute.

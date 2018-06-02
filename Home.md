@@ -72,7 +72,7 @@ I have never been to the USA\@. This is too expensive a trip.
 ```
 This solution is explained in detail in [this answer](https://tex.stackexchange.com/a/55112). No automation is possible since there is no simple, reliable way to programmatically decide whether such period ends a sentence.
 
-The violation of rule 2, in case 2, also has a straightforward solution, but there are possibilites for automated fixes as well (because the number of abbreviations is limited). The straightforward, manual solution is the macro `\ ` (backslash followed by a space), which inserts an inter-word space. E.g. write
+The violation of rule 2, in case 2, also has a straightforward solution, but there are possibilites for automated fixes as well (because the number of abbreviations is limited). The straightforward, manual solution is the macro `\␣` (backslash followed by a space), which inserts an inter-word space. E.g. write
 ```
 As a consequence of case 2, e.g.\ the sentence [...] rule 2.
 ```
@@ -98,10 +98,10 @@ To understand why this is only semi-automated, consider the following example
 ```
 Since the latin abbreviation \myeg{} stands for ``for example'', you may begin or end a sentence with it. \myEg{}, I began this sentence with \myeg. This is a new sentence.
 ```
-If the first  macro had been typed as `\myeg` (without `{}`), the following space would have been gobbled by the macro (notwithstanding our `\0`), thus yielding "[...] abbreviation e.g.stands [...]". Conversely, if the third macro had been typed as `\myeg{}`, then the next character would have been the empty group `{}` and not `.`, hence the result "[...] with e.g.. This [...]". Therefore, this semi-automated solution require the user to remove the empty group `{}` when closing a sentence.
+If the first  macro had been typed as `\myeg` (without `{}`), the following space would have been gobbled by the macro (notwithstanding our `\@`), thus yielding "[...] abbreviation e.g.stands [...]". Conversely, if the third macro had been typed as `\myeg{}`, then the next character would have been the empty group `{}` and not `.`, hence the result "[...] with e.g.. This [...]". Therefore, this semi-automated solution require the user to remove the empty group `{}` when closing a sentence.
 I deliberately added a comma after the second occurrence to show that this situation is correctly typeset. One may surmise that working around this spacing issue is one possible reason for the popularity of this following comma in the USA.
 
-Finally, a fully automated---if less robust---solution additionally uses the clever `\xspace` macro from its [eponym package](http://www.ctan.org/pkg/xspace). This macro purportedly prevent a macro from gobbling the following space, i.e. insert a "smart" space, thus removing the need to append an empty group `{}`. Therefore, the following definition
+Finally, a fully automated---if less robust---solution additionally uses the clever `\xspace` macro from its [eponym package](http://www.ctan.org/pkg/xspace). This macro purportedly prevents a macro from gobbling the following space, i.e. insert a "smart" space, thus removing the need to append an empty group `{}`. Therefore, the following definition
 ```
 \newcommand{\myeg}{e.g\ifnextchar{.}{}{.\@}\xspace}
 \newcommand{\myEg}{E.g\ifnextchar{.}{}{.\@}\xspace}
@@ -110,7 +110,7 @@ would allow the homogeneous syntax
 ```
 Since the latin abbreviation \myeg stands for ``for example'', you may begin or end a sentence with it. \myEg, I began this sentence with \myeg. This is a new sentence.
 ```
-Credit goes to [this answer](https://tex.stackexchange.com/a/15017).This solution is deemed less robust because `\xspace` addresses a difficult issue and has been known to be wrong. For an explanation from its author, see [this answer](https://tex.stackexchange.com/a/86620).
+Credit goes to [this answer](https://tex.stackexchange.com/a/15017). This solution is deemed less robust because `\xspace` addresses a difficult issue and has been known to be wrong. For an explanation from its author, see [this answer](https://tex.stackexchange.com/a/86620).
 
 N.b. As illustrated above, you need a different macro for each possible capitalisation of an abbreviation (e.g. \myIe, \myNb, \myPS, etc.).
 
@@ -118,6 +118,7 @@ All of this is illustrated in this [minimal example](https://github.com/texstrem
 
 ### Alternatives
 
+[This answer](https://tex.stackexchange.com/a/62608/162795) mentions two other packages whose purpose is apparently to solve this issue: [xpunctuate](http://ctan.org/pkg/xpunctuate) and [foreing](http://ctan.org/pkg/foreign). Any feedback on them would be appreciated here.
 
 # Presentation slides
 
@@ -131,6 +132,21 @@ This blog post explains why: http://pbelmans.ncag.info/blog/2011/02/20/why-latex
 ## Dark beamer themes:
 - [solarized](https://github.com/texstremists/Document-design/blob/master/Beamer/beamercolorthemesolarizeddark.sty)
 - [zenburn](https://github.com/texstremists/Document-design/blob/master/Beamer/beamercolorthemezenburn.sty)
+
+## Metropolis: enlarge your progression bar
+The beamer theme [metropolis](https://ctan.org/pkg/beamertheme-metropolis) has a nice progression. In some situations, however, its default thickness is too thin for it to be seen. There are several progression bars, depending on the options passed to the package, and here are the related lengths
+```
+\metropolis@titleseparator@linewidth
+\metropolis@progressonsectionpage@linewidth
+\metropolis@progressinheadfoot@linewidth
+```
+
+To set one to 1pt (e.g.), use
+```
+\makeatletter
+\setlength{\metropolis@progressinheadfoot@linewidth}{1pt}
+\makeatother
+```
 
 # Typefaces
 
@@ -174,3 +190,5 @@ To do the same with this combination, use the following code ([source](https://t
 \printbibliography
 \end{document}
 ```
+
+N.b. While this may solve many issues, nothing can be taken for granted regarding a journal's composition system. There is no guessing what may be available and [some](https://publications.agu.org/files/2016/11/AGU-Latex-Instructions.pdf) even forbid the usage of `\newcommand`. See [this answer](https://tex.stackexchange.com/a/12179/162795) for a (seven-year old) explanation.

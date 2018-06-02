@@ -33,7 +33,7 @@ These are packages which require learning but provide great features definitely 
 [Explanations pending]
 
 - [tikz](https://ctan.org/pkg/tikz) and [pgfplots](https://ctan.org/pkg/pgfplots)
-- [siunitx](https://ctan.org/pkg/siunitx)
+- [siunitx](https://ctan.org/pkg/siunitx): see our section about [typesetting scientific quantities](https://github.com/texstremists/Document-design/wiki#typesetting-scientific-quantities)
 - [biblatex](https://ctan.org/pkg/biblatex)
 - [mathtools](https://ctan.org/pkg/mathtools), [amsmath](https://ctan.org/pkg/amsmath) and [amsthm](https://ctan.org/pkg/amsthm)
 - [cleverref](https://ctan.org/pkg/cleverref)
@@ -44,19 +44,27 @@ These are packages which require learning but provide great features definitely 
 Some advices specific to source code editing. These may change your workflow somewhat.
 
 - Use [version control](https://en.wikipedia.org/wiki/Version_control).
-- Use an editor with syntax highlighting, automatic indentation and code folding.
+- Use an editor with syntax highlighting, automatic indentation and code folding. See this [big list](https://tex.stackexchange.com/questions/339/latex-editors-ides) on tex.stackexchange for some suggestions.
 - Write only one sentence per line: this makes version comparisons (e.g. from version control) easier to read.
 
 See also answers to [this question](https://tex.stackexchange.com/questions/40775/are-there-any-coding-style-guidelines-for-latex) on tex.stackexchange.
 
+
 # Detect unused references
 [checkcite](https://ctan.org/pkg/checkcites) is a useful program to detect unused or undefined bibliography references. It is distributed in both MiKTeX and TeX Live. Its utilisation is very simple, and you can display a short help with
-`checkcites -h`
+```
+checkcites -h
+```
 Here is its basic use for myfile.tex and BibTeX (to be run from the same directory):
-`checkcites myfile`
+```
+checkcites myfile
+```
 If you processed your .bib file with Biber, use instead:
-`checkcites -b biber myfile`
+```
+checkcites -b biber myfile
+```
 N.B. Your document must be compiled, since checkcites relies on myfile.aux or myfile.bcf. For more details, see its manual: either on [CTAN](http://mirrors.standaloneinstaller.com/ctan/support/checkcites/checkcites-doc.pdf) or with `texdoc checkcites`.
+
 
 # Check LaTeX code
 
@@ -65,8 +73,11 @@ N.B. Your document must be compiled, since checkcites relies on myfile.aux or my
 - mathematical operators typeset as variables (e.g. $sin x$ instead of $\sin x$);
 - use of TEX primitives where LaTeX equivalents are available and recommended.
 
-Basic usage on `file.tex`: run in a command line from the same directory
+Basic usage on `file.tex`: run 
 ```
 chktex file.tex
 ```
+in a command line from the same directory
 There are many customisation options detailed in the documentation, mostly about which mistakes to report and how.
+
+See also the `nag` package in the [list of recommended packages](https://github.com/texstremists/Document-design/wiki/Good-practices#no-brainer-packages).
