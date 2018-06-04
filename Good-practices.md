@@ -2,12 +2,21 @@ This page lists good practices, mostly related to LaTeX. Here "good practices" m
 
 [Note: Since most of the wiki is dedicated to good practices, this page may end up broken down into separate pages, each dedicated to a specific topic]
 
+**Contents**
+
+   * [Packages](#packages)
+      * [No-brainer packages](#no-brainer-packages)
+      * [Advanced packages](#advanced-packages)
+   * [Coding](#coding)
+   * [Detect unused references](#detect-unused-references)
+   * [Check LaTeX code](#check-latex-code)
+
 # Packages
 
 ## No-brainer packages
-Packages that could be loaded by default and work almost just by loading them: they do not require much work or learning (e.g. not siunitx or pgfplots). The only possible reasons not to use one would be: 
-- it does not affect your document; 
-- compatibility issue (e.g. with a journal). 
+Packages that could be loaded by default and work almost just by loading them: they do not require much work or learning (e.g. not siunitx or pgfplots). The only possible reasons not to use one would be:
+- it does not affect your document;
+- compatibility issue (e.g. with a journal).
 To contributors: why and when use them.
 
 - [lmodern](https://ctan.org/pkg/lmodern): if you use LaTeX default typeface, Computer Modern, you should load this package. This is basically an updated and improved version of Computer Modern. It looks the same as Computer Modern, but its advantages include extended character set, better accent placement, better hinting [need help to extend this list]. See [this comparison](https://tex.stackexchange.com/a/1393).
@@ -18,16 +27,16 @@ To contributors: why and when use them.
 - [hyperref](https://ctan.org/pkg/hyperref): it makes references (both internal and external) into clickable links, for PDF outputs only. It provides many customisation options, but its default behaviour is useful enough in itself to justify its mention here. Incompatibility issues with other packages are possible yet unlikely, and probably documented.
 - [babel](https://ctan.org/pkg/babel): tweaks typography settings according to a language's typography rule. Its modifications are many, see its documentation for an better explanation. Multilingual documents are supported, but require some learning from the documentation. It is widely supported and compatible. Load it for 'chosenLanguage' with
 `\usepackage[chosenLanguage]{babel}`.
-N.b. although `french` and `english` options are supported, those are not languages but aliases (to `francais` and `american`, respectively). 
+N.b. although `french` and `english` options are supported, those are not languages but aliases (to `francais` and `american`, respectively).
 - [csquotes](https://ctan.org/pkg/csquotes): provides the \enquote macro for well-formatted quotation marks consistent throughout the document and with the language set with `babel`. Usage: `\enquote{quoted text}`. Some bibliography compositors (biblatex for sure) use it, if loaded, to typeset references consistently with the body of the document (and its language).
 
 See also [this big-list](https://tex.stackexchange.com/questions/553/what-packages-do-people-load-by-default-in-latex) on tex.stackexchange.
 
 ## Advanced packages
 
-These are packages which require learning but provide great features definitely worth the time. Possible reasons not to use one are: 
-- it does not affect your document; 
-- compatibility issue (e.g. with a journal); 
+These are packages which require learning but provide great features definitely worth the time. Possible reasons not to use one are:
+- it does not affect your document;
+- compatibility issue (e.g. with a journal);
 - you do not have time to learn it (yet).
 
 [Explanations pending]
@@ -73,7 +82,7 @@ N.B. Your document must be compiled, since checkcites relies on myfile.aux or my
 - mathematical operators typeset as variables (e.g. $sin x$ instead of $\sin x$);
 - use of TEX primitives where LaTeX equivalents are available and recommended.
 
-Basic usage on `file.tex`: run 
+Basic usage on `file.tex`: run
 ```
 chktex file.tex
 ```

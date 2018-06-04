@@ -1,10 +1,9 @@
-# Bibliography
+**Contents**
 
-   * [Bibliography](#bibliography)
-      * [Submitting with biblatex](#submitting-with-biblatex)
+   * [Submitting with biblatex](#submitting-with-biblatex)
 
 
-## Submitting with biblatex
+# Submitting with biblatex
 With (natbib+)bibtex, the content of the .bbl file can be copied into the .tex before submission. This prevent any mishap with bibliography compilation.
 This is all the more relevant with biblatex+biber, since it is rarely supported by journals.
 To do the same with this combination, use the following code ([source](https://tex.stackexchange.com/questions/12175/biblatex-submitting-to-a-journal)).
@@ -12,7 +11,7 @@ To do the same with this combination, use the following code ([source](https://t
 ```latex
 \documentclass{...}
 ...
-\usepackage[style=numeric-verb]{biblatex}% change it for your needs 
+\usepackage[style=numeric-verb]{biblatex}% change it for your needs
 \addbibressource{examples}
 %-------------- start insert modified commands ------------------
 \makeatletter

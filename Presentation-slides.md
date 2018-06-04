@@ -1,4 +1,4 @@
-# Presentation slides
+**Contents**
 
    * [Presentation slides](#presentation-slides)
       * [Beamer](#beamer)
@@ -10,7 +10,7 @@
 ## Beamer
 
 ### Beamer-clock
-A beamer command displaying the slides advancements in the form of a minimalistic clock: 
+A beamer command displaying the slides advancements in the form of a minimalistic clock:
 
 ![](https://i.imgur.com/YDL258S.gif)
 
