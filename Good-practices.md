@@ -17,18 +17,18 @@ This page lists good practices, mostly related to LaTeX. Here "good practices" m
 Packages that could be loaded by default and work almost just by loading them: they do not require much work or learning (e.g. not siunitx or pgfplots). The only possible reasons not to use one would be:
 - it does not affect your document;
 - compatibility issue (e.g. with a journal).
-To contributors: why and when use them.
+  To contributors: why and when use them.
 
 - [lmodern](https://ctan.org/pkg/lmodern): if you use LaTeX default typeface, Computer Modern, you should load this package. This is basically an updated and improved version of Computer Modern. It looks the same as Computer Modern, but its advantages include extended character set, better accent placement, better hinting [need help to extend this list]. See [this comparison](https://tex.stackexchange.com/a/1393).
 - [mleftright](https://ctan.org/pkg/mleftright): If you use \left and \right for automatic delimiter size, then you should now that they add extra space left and right. This is generally considered a bad behaviour, which this package has been created to fix. It provides alternative commands \mleft and \mright to be used instead of \left and \right: same behaviour with spacing issue fixed. See package documentation for explanation and illustration of this issue.
 - [nag](https://ctan.org/pkg/nag): this package warns you whenever you use something (macro, package, etc.) deprecated or advised against. It has no effect on the output, it only issues warnings in the compilation log. Its documentation recommend to load it before the \documentclass macro with
-`\RequirePackage[l2tabu, orthodox]{nag}`.
+  `\RequirePackage[l2tabu, orthodox]{nag}`.
 - [microtype](https://ctan.org/pkg/microtype): improves LaTeX's default typesetting abilities. Although it grants the user extensive control over typography, the mere act of loading it improves outputs in many small ways (see its documentation for examples). Performance and features are engine-dependent, but only `latex` is not supported.
 - [hyperref](https://ctan.org/pkg/hyperref): it makes references (both internal and external) into clickable links, for PDF outputs only. It provides many customisation options, but its default behaviour is useful enough in itself to justify its mention here. Incompatibility issues with other packages are possible yet unlikely, and probably documented.
 - [babel](https://ctan.org/pkg/babel): tweaks typography settings according to a language's typography rule. Its modifications are many, see its documentation for an better explanation. Multilingual documents are supported, but require some learning from the documentation. It is widely supported and compatible. Load it for 'chosenLanguage' with
-`\usepackage[chosenLanguage]{babel}`.
-N.b. although `french` and `english` options are supported, those are not languages but aliases (to `francais` and `american`, respectively).
-- [csquotes](https://ctan.org/pkg/csquotes): provides the \enquote macro for well-formatted quotation marks consistent throughout the document and with the language set with `babel`. Usage: `\enquote{quoted text}`. Some bibliography compositors (biblatex for sure) use it, if loaded, to typeset references consistently with the body of the document (and its language).
+  `\usepackage[chosenLanguage]{babel}`.
+  N.b. although `french` and `english` options are supported, those are not languages but aliases (to `francais` and `american`, respectively).
+- [csquotes](https://ctan.org/pkg/csquotes): provides the `\enquote` macro for well-formatted quotation marks consistent throughout the document and with the language set with `babel`. Usage: `\enquote{quoted text}`. Some bibliography compositors (biblatex for sure) use it, if loaded, to typeset references consistently with the body of the document (and its language).
 
 See also [this big-list](https://tex.stackexchange.com/questions/553/what-packages-do-people-load-by-default-in-latex) on tex.stackexchange.
 
@@ -41,12 +41,13 @@ These are packages which require learning but provide great features definitely 
 
 [Explanations pending]
 
-- [tikz](https://ctan.org/pkg/tikz) and [pgfplots](https://ctan.org/pkg/pgfplots)
+- [tikz](https://ctan.org/pkg/tikz) and [pgfplots](https://ctan.org/pkg/pgfplots): to draw and plot (see [TikZ showcase](http://www.texample.net/tikz/examples/) and [pgfplots gallery](http://pgfplots.sourceforge.net/gallery.html)). Note that it can insure consistency of your graphs with the rest of your document (with fonts, colors, references, size). Exported supported from MATLAB, GeoGebra, Gmsh.
 - [siunitx](https://ctan.org/pkg/siunitx): see our section about [typesetting scientific quantities](https://github.com/texstremists/Document-design/wiki/General-typesetting#typesetting-scientific-quantities)
 - [biblatex](https://ctan.org/pkg/biblatex)
 - [mathtools](https://ctan.org/pkg/mathtools), [amsmath](https://ctan.org/pkg/amsmath) and [amsthm](https://ctan.org/pkg/amsthm)
-- [cleverref](https://ctan.org/pkg/cleverref)
-- [glossaries](https://ctan.org/pkg/glossaries): [ask Baptiste]
+- [subcaption](): reference package for creating sub-figures and sub-tables with individual captions and references.
+- [cleverref](https://ctan.org/pkg/cleverref): deals with cross-references for you. Adapts reference formatting and name to the object type (equation, figure, table, etc.), manages ranges and lists in a fully customizable fashion.
+- [glossaries](https://ctan.org/pkg/glossaries): unifies the definition and management of your glossary, index, acronym or symbol lists, and as many more as you want. Multi-language support and a lot of possible customizations in style ([see showcase](https://www.dickimaw-books.com/gallery/glossaries-styles/)), sorting and use; organized with different levels of complexity. 
 
 
 # Coding
