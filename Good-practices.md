@@ -42,11 +42,11 @@ These are packages which require learning but provide great features definitely 
 [Explanations pending]
 
 - [tikz](https://ctan.org/pkg/tikz) and [pgfplots](https://ctan.org/pkg/pgfplots)
-- [siunitx](https://ctan.org/pkg/siunitx): see our section about [typesetting scientific quantities](https://github.com/texstremists/Document-design/wiki#typesetting-scientific-quantities)
+- [siunitx](https://ctan.org/pkg/siunitx): see our section about [typesetting scientific quantities](https://github.com/texstremists/Document-design/wiki/General-typesetting#typesetting-scientific-quantities)
 - [biblatex](https://ctan.org/pkg/biblatex)
 - [mathtools](https://ctan.org/pkg/mathtools), [amsmath](https://ctan.org/pkg/amsmath) and [amsthm](https://ctan.org/pkg/amsthm)
 - [cleverref](https://ctan.org/pkg/cleverref)
-- [acronym](https://ctan.org/pkg/acronym)
+- [glossaries](https://ctan.org/pkg/glossaries): [ask Baptiste]
 
 
 # Coding

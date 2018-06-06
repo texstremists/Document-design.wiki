@@ -57,14 +57,14 @@ This blog post explains why: http://pbelmans.ncag.info/blog/2011/02/20/why-latex
 
 ### Metropolis: enlarge your progression bar
 The beamer theme [metropolis](https://ctan.org/pkg/beamertheme-metropolis) has a nice progression. In some situations, however, its default thickness is too thin for it to be seen. There are several progression bars, depending on the options passed to the package, and here are the related lengths
-```
+```latex
 \metropolis@titleseparator@linewidth
 \metropolis@progressonsectionpage@linewidth
 \metropolis@progressinheadfoot@linewidth
 ```
 
 To set one to 1pt (e.g.), use
-```
+```latex
 \makeatletter
 \setlength{\metropolis@progressinheadfoot@linewidth}{1pt}
 \makeatother

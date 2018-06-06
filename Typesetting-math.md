@@ -107,11 +107,11 @@ N.b. the above applies motly to `latex` and `pdflatex` engines. With `xelatex` a
 # Clever equation numeration
 
 To remove numerotation on equations not referred to in the document, use [mathtools's](https://ctan.org/pkg/mathtools) `showonlyrefs` option:
-```
+```latex
 \usepackage[showonlyrefs]{mathtools}
 ```
 or
-```
+```latex
 \usepackage{mathtools}
 \mathtoolsset{showonlyrefs}
 ```
