@@ -122,7 +122,7 @@ All of this is illustrated in this [minimal example](https://github.com/texstrem
 
 ## Alternatives
 
-[This answer](https://tex.stackexchange.com/a/62608/162795) mentions two other packages whose purpose is apparently to solve this issue: [xpunctuate](http://ctan.org/pkg/xpunctuate) and [foreing](http://ctan.org/pkg/foreign). Any feedback on them would be appreciated here.
+[This answer](https://tex.stackexchange.com/a/62608/162795) mentions two other packages whose purpose is apparently to solve this issue: [xpunctuate](http://ctan.org/pkg/xpunctuate) and [foreign](http://ctan.org/pkg/foreign). Any feedback on them would be appreciated here.
 
 
 # Hyphens and dashes

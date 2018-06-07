@@ -76,19 +76,56 @@ It is also possible to typeset inline fractions with different height levels for
 
 # Typeface
 
-A simple and clear set of rules can be found on [the AMS](https://www.ametsoc.org/ams/index.cfm/publications/authors/journal-and-bams-authors/formatting-and-manuscript-components/mathematical-formulas-units-and-time-and-date/#) website, and this is what people commonly agree with. In short,
-- most quantities are *italic* except those made of multiple characters;
+The general typographic rule is that *the math font should be different from the text font*, so that the two cannot be confused. There are several ways to abide by this rule, and therefore several conventions. In the following, we do our best to present an unbiased overview of various conventions, to distinguish rules from habits and to provide arguments for our recommendations.
+
+A simple and clear example of math typesetting conventions can be found on the [AMS  website](https://www.ametsoc.org/ams/index.cfm/publications/authors/journal-and-bams-authors/formatting-and-manuscript-components/mathematical-formulas-units-and-time-and-date/), the gist of which is:
+- most math quantities are *italic* (barring those made of multiple characters);
 - operators are typeset in roman (including the differential operator, see below).
 
-In LaTeX, be careful and use `\mathrm{}` or `\text{}` whenever the entity is made of multiple characters. `$\sin x$` is clearer (and looks better) than `$sin\,x$`.
+However, this is only one example. For a very good example of another convention, see the famous [Concrete Mathematics](https://www.csie.ntu.edu.tw/~r97002/temp/Concrete%20Mathematics%202e.pdf) book, by none other than Donald Knuth himself; the 'note on notation' p. x--xi (p. 10--11 of the PDF) is a good place to start.
+
+A convention that seem universal enough to be a rule is that two types of words should be typographically set apart in math typesetting:
+1. reserved keywords (e.g. operators, named numbers, named sets) and
+2. characters not explicitly denoting a mathematical object (e.g. 'min' in `x_{min}`, 'tolerance' in `f(x) < tolerance`), which are therefore closer to text.
+
+Category 1 is related to various convention, depending on the keyword considered. LaTeX has many predefined operators (some from the `amsmath` package) (e.g. `\sin`); the recommended way to define your own is
+```latex
+\DeclareMathOperator{\operatorMacro}{nameOfTheOperator}
+```
+or, if you do not want to define a specific macro (not recommended), use in your document `\operatorname{nameOfTheOperator`. Those two commands are provided by the `amsopn` package, loaded systematically by the `amsmath` package, and will adapt the font as well as provide correct spacing. See below for the specific case of the differential operator. 
+
+Category 2 is more straightforward. Common use is to typeset those quantities in a different font shape than your mathematical objects, e.g. upright if your mathematical object are slanted. For this, the `unicode-math` package provides the `\mathup` macro. If you cannot use `unicode-math` because you compile neither with `xelatex` nor with `lualatex`, you must use either `\mathrm` or `\mathsf`, depending on whether your current math font is serif or sans serif, respectively.
+N.b. Text typeset in a math environment should use the text typeface, for which the `amsmath` package provides the macro `\text{}`.
+The content of this paragraph is illustrated in [text-in-math.tex](https://github.com/texstremists/Document-design/blob/master/typefaces/text-in-math.tex), which we invite you to compile.
+
+Conversely, mathematical objects should always be typeset in math font, even within the text. Therefore,
+```latex
+Allan claimed in 2007 that the value of k should remain close to 3000.
+```
+is an example of bad typesetting. A corrected version would be
+```latex
+Allan claimed in 2007 that the value of $k$ should remain close to $3000$.
+```
+If you use the recommended `siunitx` package, then you can replace `$3000$` with `\num{3e3}`.
+
+The pairing of two different typefaces (text and math) is not a trivial issue; fortunately, there exist many typefaces available to LaTeX which contain matching text and math fonts (e.g. Latin Modern, Libertinus, kpfonts, most of TeX Gyre typefaces). You can find a showcase of available free OpenType serif math typefaces at the end of [fontastic.pdf](https://github.com/texstremists/Document-design/blob/master/typefaces/fontastic.pdf), and another of sans serif math typefaces in [sans-serif-math_showcase.pdf](https://github.com/texstremists/Document-design/blob/master/typefaces/sans-serif-math_showcase.pdf).
 
 ## Differential operator definition
-It should be typeset so as to distinguish it from a variable named d, e.g. If math are typeset in italic shape, the most common choice is to typeset it in roman shape.
-We suggest to define \diff in the preamble with
-`\newcommand*{\diff}{\mathop{}\!\mathrm{d}}`,
-then use it as, e.g.
-`$\int_{\Gamma} f(s) \diff s$`.
-Note that `\mathop{}\!` is here to ensure correct spacing [reference needed].
+It should be typeset so as to distinguish it from an object named 'd' (see above). If math are typeset in italic shape, the most common choice is to typeset it in upright shape. We recommend two alternative definitions, depending on how much space you want between the operator and its target.
+
+For normal operator spacing (such as with `\sin x`), use
+```latex
+\DeclareMathOperator{\diffD}{d} 
+```
+
+So far, we merely applied what was said above. This section exists because some find that the previous definition sets too large a space between the operator and its target. To set only a thin space, use
+```latex
+\newcommand{\diff}{\operatorname{d}\!}
+```
+
+In any case, the macro is used instead of 'd'. We highly recommend that you look at the example file [differential-operator.tex](https://github.com/texstremists/Document-design/blob/master/Latex/differential-operator.tex) to compare the different solutions, along with some other definitions that we recommend against.
+
+To typeset the differential operator in italic shape, replace `d` with `\mathit{d}` in any of the definitions above.
 
 # Punctuation
 It is often that equations are displayed without punctuation.
