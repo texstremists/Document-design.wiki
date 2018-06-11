@@ -69,10 +69,11 @@ The ISO recommendation implementation can be found [on the repository](https://g
 Take a look at [stackexchange thread](https://tex.stackexchange.com/questions/135725/guidelines-for-typesetting-fractions) and [Ellen Swanson's book](ftp://ftp.ams.org/pub/author-info/documentation/howto/mit-2.pdf), page 17. Here's a summary.
 
 Stacked fractions with horizontal lines (`$\frac{a}{b}$`) tend to be systematically used, which can cause problems because of the vertical space it requires: in a paragraph, the line spacing can become ugly.
-For inline text, prefer using the horizontal format $a/b$. It is strongly recommended for exponent fractions: `$x^{a/b}$` and not `$x^{\frac{a}{b}}$`.
-Consider also using the exponent version `$ab^{-1}$`.
+For inline text, prefer using the horizontal format `$a/b$` or the exponent version `$ab^{-1}$`. The former is strongly recommended for exponent fractions: `$x^{a/b}$` and not `$x^{\frac{a}{b}}$`.
 
-It is also possible to typeset inline fractions with different height levels for the numerator and the denominator, such as in the % symbol. In LaTeX, the best way to do this is with the `\sfrac` macro ported from the LaTeX3 project to LaTeX2e in the `xfrac` package. Use it as `\sfrac{numerator}{denominator}` or `$\sfrac{numerator}{denominator}$`; this macro works in text mode as well as in math mode. Be aware that it requires recent developments from LaTeX3 project: those are included in standard LaTeX distributions but may not be available in some journals (as usual).
+It is also possible to typeset inline fractions with different height levels for the numerator and the denominator, such as in the % symbol. In LaTeX, the best way to do this is with the `\sfrac` macro ported from the LaTeX3 project to LaTeX2e in the `xfrac` package. Use it as `\sfrac{numerator}{denominator}`. This macro works in text mode as well as in math mode, and is well-suited to exponent fractions besides. Be aware that it requires recent developments from LaTeX3 project: those are included in standard LaTeX distributions but may not be available in some journals (as usual).
+
+All those method to typeset fractions in text are illustrated in the example [fractions](https://github.com/texstremists/Document-design/blob/master/Latex/fractions.tex).
 
 # Typeface
 
@@ -84,17 +85,17 @@ A simple and clear example of math typesetting conventions can be found on the [
 
 However, this is only one example. For a very good example of another convention, see the famous [Concrete Mathematics](https://www.csie.ntu.edu.tw/~r97002/temp/Concrete%20Mathematics%202e.pdf) book, by none other than Donald Knuth himself; the 'note on notation' p. x--xi (p. 10--11 of the PDF) is a good place to start.
 
-A convention that seem universal enough to be a rule is that two types of words should be typographically set apart in math typesetting:
+A convention that seems universal enough to be a rule is that two categories of words should be typographically set apart in math typesetting:
 1. reserved keywords (e.g. operators, named numbers, named sets) and
 2. characters not explicitly denoting a mathematical object (e.g. 'min' in `x_{min}`, 'tolerance' in `f(x) < tolerance`), which are therefore closer to text.
 
-Category 1 is related to various convention, depending on the keyword considered. LaTeX has many predefined operators (some from the `amsmath` package) (e.g. `\sin`); the recommended way to define your own is
+Category 1 is related to various conventions, depending on the keyword considered. LaTeX has many predefined operators (e.g. `\sin`); the recommended way to define your own is
 ```latex
 \DeclareMathOperator{\operatorMacro}{nameOfTheOperator}
 ```
-or, if you do not want to define a specific macro (not recommended), use in your document `\operatorname{nameOfTheOperator`. Those two commands are provided by the `amsopn` package, loaded systematically by the `amsmath` package, and will adapt the font as well as provide correct spacing. See below for the specific case of the differential operator. 
+or, if you do not want to define a specific macro (not recommended), use in your document `\operatorname{nameOfTheOperator}`. Those two commands are provided by the `amsopn` package, loaded systematically by the `amsmath` package, and will adapt the font as well as provide correct spacing. See below for the specific case of the differential operator. 
 
-Category 2 is more straightforward. Common use is to typeset those quantities in a different font shape than your mathematical objects, e.g. upright if your mathematical object are slanted. For this, the `unicode-math` package provides the `\mathup` macro. If you cannot use `unicode-math` because you compile neither with `xelatex` nor with `lualatex`, you must use either `\mathrm` or `\mathsf`, depending on whether your current math font is serif or sans serif, respectively.
+Category 2 is more straightforward. Common use is to typeset those quantities in a different font shape than your mathematical objects, e.g. upright if your mathematical objects are slanted. For this, the `unicode-math` package provides the `\mathup` macro. If you cannot use `unicode-math` because you compile neither with `xelatex` nor with `lualatex`, you must use either `\mathrm{}` or `\mathsf{}`, depending on whether your current math font is serif or sans serif, respectively.
 N.b. Text typeset in a math environment should use the text typeface, for which the `amsmath` package provides the macro `\text{}`.
 The content of this paragraph is illustrated in [text-in-math.tex](https://github.com/texstremists/Document-design/blob/master/typefaces/text-in-math.tex), which we invite you to compile.
 
@@ -115,7 +116,7 @@ It should be typeset so as to distinguish it from an object named 'd' (see above
 
 For normal operator spacing (such as with `\sin x`), use
 ```latex
-\DeclareMathOperator{\diffD}{d} 
+\DeclareMathOperator{\diff}{d} 
 ```
 
 So far, we merely applied what was said above. This section exists because some find that the previous definition sets too large a space between the operator and its target. To set only a thin space, use
