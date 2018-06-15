@@ -19,7 +19,7 @@ The LaTeX reference for such typesetting is the [siunitx](https://ctan.org/pkg/s
 - `\si` macro for unit alone. E.g. `values are in \si{\kilo\joule\per\cubic\metre}`.
 - `\num` macro for quantities alone. E.g. `\num{8.47e-1+-.1}`. See also `\numlist` and `\numrange`.
 - `S` column type for proper alignment in tabular with different number of figures. E.g. to align in a same column 9.686, -102.1 and 23x10^-4.
-  Its manual is well-designed for impatient readers, and rife with examples.
+  Its manual is well-designed for impatient readers, and rife with examples. If you wonder 'Why use a package to typeset units?', then you should read the answers to [that question](https://tex.stackexchange.com/questions/107818/why-use-a-package-to-typeset-units) on tex.stackexchange.
 
 # Accessing text width in LaTeX
 Lengths related to page layout can be accessed through macros, e.g. `\paperheight`; see the [wikibook](https://en.wikibooks.org/wiki/LaTeX/Page_Layout) for a list. Text width is a complex one because columns, lists, etc. may change it throughout a document. Here is a summary of the most useful lengths:

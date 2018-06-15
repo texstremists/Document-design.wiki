@@ -28,7 +28,7 @@ Packages that could be loaded by default and work almost just by loading them: t
 - [babel](https://ctan.org/pkg/babel): tweaks typography settings according to a language's typography rule. Its modifications are many, see its documentation for an better explanation. Multilingual documents are supported, but require some learning from the documentation. It is widely supported and compatible. Load it for 'chosenLanguage' with
   `\usepackage[chosenLanguage]{babel}`.
   N.b. although `french` and `english` options are supported, those are not languages but aliases (to `francais` and `american`, respectively).
-- [csquotes](https://ctan.org/pkg/csquotes): provides the `\enquote` macro for well-formatted quotation marks consistent throughout the document and with the language set with `babel`. Usage: `\enquote{quoted text}`. Some bibliography compositors (biblatex for sure) use it, if loaded, to typeset references consistently with the body of the document (and its language).
+- [csquotes](https://ctan.org/pkg/csquotes): provides the `\enquote` macro for well-formatted quotation marks consistent throughout the document and with the language set with `babel`. Usage: `\enquote{quoted text}`. It handles [nested quotations](https://en.wikipedia.org/wiki/Quotation_mark#Summary_table) too. Some bibliography compositors (biblatex for sure) use it, if loaded, to typeset references consistently with the body of the document (and its language).
 
 See also [this big-list](https://tex.stackexchange.com/questions/553/what-packages-do-people-load-by-default-in-latex) on tex.stackexchange.
 
