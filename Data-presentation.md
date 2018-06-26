@@ -13,8 +13,18 @@ As for discrete colour palettes, Paul Tol proposes a lot a well-explained ressou
 
 
 # Using PSfrag
-PSfrag is a latex package which can replace a "tag" in an `.eps` file with an arbitrary latex construction. The working example is given in it's [documentation](https://ctan.crest.fr/tex-archive/macros/latex/contrib/psfrag/pfgguide.pdf) section 7. Here are few considerations that one might take while using this package. 
-* The figure should be an `.eps` file. Generally, there are no issues while exporting `.eps` from Matlab however with some commands, for instance ```set(gcf,'Color','red')```, it exports figure as a binary file. So, these files should be opened with some text editor to check whether they are actually vector graphics or contains binary data just as in `.png` and `.jpg`.
-* PSfrag also works with `.eps` files exported from graphic software with GUI for example [Inkspace](https://inkscape.org/en/), [Xfig](http://mcj.sourceforge.net/), etc. 
-* To compile a document in an IDE such as TexStudio `DVI->PS->PDF Chain` should be used. 
-* Compiling a document in `terminal` does not create extra `-converted-to-.pdf` files. To compile in the `terminal` first do `latex filename.tex` then `dvips -Ppdf -t a4 filename.dvi` and finally `ps2pdf -dEmbedAllFonts=true filename.ps`. You can check options for `dvips` and `ps2pdf` packages using `man` command in terminal.
+
+PSfrag is a LaTeX package which can replace a "tag" (i.e. string of characters) in an `.eps` file with an arbitrary LaTeX code. The working example is given in its [documentation](http://mirrors.ctan.org/macros/latex/contrib/psfrag/pfgguide.pdf) section 7. Here are few considerations that one might take while using this package. 
+* Image format: The figure should be an `.eps` file.
+  * Generally, there are no issues while exporting `.eps` from Matlab; however, some commands make it export as a binary file (for instance `set(gcf,'Color','red')`). So, these files should be opened with some text editor to check whether they are actually vector graphics or contain binary data just as in `.png` and `.jpg`.
+  * PSfrag also works with `.eps` files exported from graphic software such as [Inkspace](https://inkscape.org/en/) or [Xfig](http://mcj.sourceforge.net/). 
+* Compilation: PSfrag requires the `latex` compiler.
+  * The manual (i.e. from terminal) process is
+  ```
+  latex filename.tex
+  dvips -o newfilename.ps filename.dvi
+  ps2pdf newfilename.ps
+  ```
+  Look up the options of these commands with `man` (e.g. `man dvips`).
+  * Many LaTeX IDE (such as TexStudio) call this building process 'DVI->PS->PDF Chain'.
+  * *Warning*: this may not be your usual build process. If you do not know which you use, then you probably use `pdflatex`. Consequently, features you are used to and rely on may not be compatible with the `latex` compiler. Such features include the `hyperref` and `microtype` packages, and the capacity to include pdf files into your document (see answers to [this question](https://tex.stackexchange.com/questions/349/what-is-the-practical-difference-between-latex-and-pdflatex) on TSE). While there is no 'default' LaTeX compiler, `pdflatex` is generally the reference standard (see [this answer](https://tex.stackexchange.com/questions/2811/is-there-any-reason-to-compile-to-dvi-rather-than-pdf-these-days) on TSE).
