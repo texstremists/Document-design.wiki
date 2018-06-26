@@ -14,7 +14,7 @@ As for discrete colour palettes, Paul Tol proposes a lot a well-explained ressou
 
 # Using PSfrag
 
-PSfrag is a LaTeX package which can replace a "tag" (i.e. string of characters) in an `.eps` file with an arbitrary LaTeX code. The working example is given in its [documentation](http://mirrors.ctan.org/macros/latex/contrib/psfrag/pfgguide.pdf) section 7. Here are few considerations that one might take while using this package. 
+PSfrag is a LaTeX package which can replace a "tag" (i.e. string of characters) in an `.eps` file with an arbitrary LaTeX code. The working example is given in its [documentation](http://mirrors.ctan.org/macros/latex/contrib/psfrag/pfgguide.pdf) section 7. Here are a few considerations that one might take while using this package. 
 * Image format: The figure should be an `.eps` file.
   * Generally, there are no issues while exporting `.eps` from Matlab; however, some commands make it export as a binary file (for instance `set(gcf,'Color','red')`). So, these files should be opened with some text editor to check whether they are actually vector graphics or contain binary data just as in `.png` and `.jpg`.
   * PSfrag also works with `.eps` files exported from graphic software such as [Inkspace](https://inkscape.org/en/) or [Xfig](http://mcj.sourceforge.net/). 
