@@ -10,6 +10,7 @@
          * [Solutions](#solutions)
          * [Alternatives](#alternatives)
       * [Hyphens and dashes](#hyphens-and-dashes)
+      * [Quotation marks](#quotation-marks)
 
 # Typesetting scientific quantities
 This applies to units, numbers and such. The main rules are summarised in the [NIST rules and style conventions](https://physics.nist.gov/cuu/Units/checklist.html).
@@ -135,3 +136,9 @@ Sources:
 - shallow but efficient: [wikipedia summary](https://en.wikipedia.org/wiki/Wikipedia:Hyphens_and_dashes) and [stackexchange answer](https://english.stackexchange.com/a/2126) to the general question of use
 - specific case of linking names (e.g. Portevin--Le Châtelier \*wink\*) and compound words: [stackexchange thread](https://tex.stackexchange.com/questions/46216/correct-use-of-hyphen-en-dash-or-em-dash-in-compound-words)
 - exhaustive: [wikipedia page](https://en.wikipedia.org/wiki/Dash#Em_dash) and the excellent [Punctuation Guide](http://www.thepunctuationguide.com/hyphen-and-dashes.html).
+
+
+# Quotation marks
+
+Quotation marks are used in several [different situations](http://www.thepunctuationguide.com/quotation-marks.html). The English (double) quotation marks (for other languages, see the [Wikipedia article](https://en.wikipedia.org/wiki/Quotation_mark?oldformat=true#Summary_table)) in LaTeX are typeset with the pair \``   ''\.
+*TODO: write about block quotes in LaTeX*
