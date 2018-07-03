@@ -140,5 +140,9 @@ Sources:
 
 # Quotation marks
 
-Quotation marks are used in several [different situations](http://www.thepunctuationguide.com/quotation-marks.html). The English (double) quotation marks (for other languages, see the [Wikipedia article](https://en.wikipedia.org/wiki/Quotation_mark?oldformat=true#Summary_table)) in LaTeX are typeset with the pair \``   ''\.
+Quotation marks are used in several [different situations](http://www.thepunctuationguide.com/quotation-marks.html). The American English double quotation marks are typeset in LaTeX with the pair \``   ''\. For other languages, see the [Wikipedia 
+article](https://en.wikipedia.org/wiki/Quotation_mark?oldformat=true#Summary_table)).
+
+For a uniform typesetting, consistent with your chosen language and supporting nested quotes, we recommend to use the `\enquote` macro instead: `\enquote{some quoted text}`. It is provided by the `csquotes` package, featured in our list of [no-brainer packages](https://github.com/texstremists/Document-design/wiki/Good-practices#no-brainer-packages). Furthermore, some bibliography packages (`biblatex` at least) use it to typeset consistently your bibliography.
+
 *TODO: write about block quotes in LaTeX*
