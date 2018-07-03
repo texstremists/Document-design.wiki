@@ -91,3 +91,10 @@ in a command line from the same directory
 There are many customisation options detailed in the documentation, mostly about which mistakes to report and how.
 
 See also the `nag` package in the [list of recommended packages](https://github.com/texstremists/Document-design/wiki/Good-practices#no-brainer-packages).
+
+
+# Word count
+
+[//]: # This page may not be the right place for this.
+
+Although not actually a good practice, you may have to count the number of words, or characters, in your document. [Texcount](http://app.uio.no/ifi/texcount/) is a powerful Perl script to count words from your TeX source, with many features: counting included files, subtotal per file/section, customising output, etc. See its website for the documentation.
