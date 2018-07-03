@@ -1,5 +1,8 @@
 Welcome to the *Document design* wiki!
 
+[//]: # (This is how you write a comment)
+[//]: # (source: https://stackoverflow.com/a/20885980)
+
 # Index
 
 - [General typesetting](https://github.com/texstremists/Document-design/wiki/General-typesetting)
