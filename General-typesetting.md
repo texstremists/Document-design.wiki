@@ -119,7 +119,7 @@ Credit goes to [this answer](https://tex.stackexchange.com/a/15017). This soluti
 
 N.b. As illustrated above, you need a different macro for each possible capitalisation of an abbreviation (e.g. \myIe, \myNb, \myPS, etc.).
 
-All of this is illustrated in this [minimal example](https://github.com/texstremists/Document-design/blob/master/Latex/abbreviation-spacing.tex), commented and easy to compile.
+All of this is illustrated in this [minimal example](https://github.com/texstremists/Document-design/blob/master/unsorted/abbreviation-spacing.tex), commented and easy to compile.
 
 ## Alternatives
 

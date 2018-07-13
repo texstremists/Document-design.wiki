@@ -52,8 +52,8 @@ This blog post explains why: http://pbelmans.ncag.info/blog/2011/02/20/why-latex
 
 
 ### Dark beamer themes:
-- [solarized](https://github.com/texstremists/Document-design/blob/master/Beamer/beamercolorthemesolarizeddark.sty)
-- [zenburn](https://github.com/texstremists/Document-design/blob/master/Beamer/beamercolorthemezenburn.sty)
+- [solarized](https://github.com/texstremists/Document-design/blob/master/presentations/beamercolorthemesolarizeddark.sty)
+- [zenburn](https://github.com/texstremists/Document-design/blob/master/presentations/beamercolorthemezenburn.sty)
 
 ### Metropolis: enlarge your progression bar
 The beamer theme [metropolis](https://ctan.org/pkg/beamertheme-metropolis) has a nice progression. In some situations, however, its default thickness is too thin for it to be seen. There are several progression bars, depending on the options passed to the package, and here are the related lengths

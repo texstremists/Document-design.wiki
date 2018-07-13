@@ -61,7 +61,7 @@ Mathematics spacing is a built-in feature of TeX, so you usually don't have to d
 The spacing of mathematical operators (`\sin`,`\cos`, *etc*.) will be automatically managed.  N.b. the set operator '\' has its own macro for proper spacing: cf. `A\backslash B` and `A\setminus B`. For personal operators, using the AMS command `\DeclareMathOperator` will do the job; see the [typeface](https://github.com/texstremists/Document-design/wiki/typesetting-math#typeface) section below for more details.
 
 A specific case is the differential "d", feeding [unending debates](https://tex.stackexchange.com/questions/14821/whats-the-proper-way-to-typeset-a-differential-operator) by itself.
-The ISO recommendation implementation can be found [on the repository](https://github.com/texstremists/Document-design/blob/master/Latex/differentialSign.tex) in the form of a `\diff` command that will leave a thin space behind and no space after the d letter, typeset upright.
+The ISO recommendation implementation can be found [on the repository](https://github.com/texstremists/Document-design/blob/master/unsorted/differentialSign.tex) in the form of a `\diff` command that will leave a thin space behind and no space after the d letter, typeset upright.
 
 
 # Fractions
@@ -73,7 +73,7 @@ For inline text, prefer using the horizontal format `$a/b$` or the exponent vers
 
 It is also possible to typeset inline fractions with different height levels for the numerator and the denominator, such as in the % symbol. In LaTeX, the best way to do this is with the `\sfrac` macro ported from the LaTeX3 project to LaTeX2e in the `xfrac` package. Use it as `\sfrac{numerator}{denominator}`. This macro works in text mode as well as in math mode, and is well-suited to exponent fractions besides. Be aware that it requires recent developments from LaTeX3 project: those are included in standard LaTeX distributions but may not be available in some journals (as usual).
 
-All those method to typeset fractions in text are illustrated in the example [fractions](https://github.com/texstremists/Document-design/blob/master/Latex/fractions.tex).
+All those method to typeset fractions in text are illustrated in the example [fractions](https://github.com/texstremists/Document-design/blob/master/unsorted/fractions.tex).
 
 # Typeface
 
@@ -124,7 +124,7 @@ So far, we merely applied what was said above. This section exists because some 
 \newcommand{\diff}{\operatorname{d}\!}
 ```
 
-In any case, the macro is used instead of 'd'. We highly recommend that you look at the example file [differential-operator.tex](https://github.com/texstremists/Document-design/blob/master/Latex/differential-operator.tex) to compare the different solutions, along with some other definitions that we recommend against.
+In any case, the macro is used instead of 'd'. We highly recommend that you look at the example file [differential-operator.tex](https://github.com/texstremists/Document-design/blob/master/unsorted/differential-operator.tex) to compare the different solutions, along with some other definitions that we recommend against.
 
 To typeset the differential operator in italic shape, replace `d` with `\mathit{d}` in any of the definitions above.
 
