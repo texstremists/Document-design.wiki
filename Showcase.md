@@ -22,3 +22,4 @@ Rational arguments in favour of LaTeX. Many are outdated, so feel free to contri
 - [The beauty of LaTeX](http://nitens.org/taraborelli/latex)
 - [Benefits of LaTeX](http://www.andy-roberts.net/writing/latex/benefits)
 - [Word Processors: Stupid and Inefficient](http://ricardo.ecn.wfu.edu/~cottrell/wp.html)
+- [LaTeX: More Than Just Academic Papers and Theses](https://www.overleaf.com/read/cyfvvyfrpmyn)

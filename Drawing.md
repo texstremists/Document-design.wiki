@@ -3,19 +3,18 @@ This page about creating graphics. It can include drawing in LaTeX but also in o
 **Contents**
 
    * [Drawing in LaTeX](#drawing-in-latex)
-      - [tikz](#tikz)
+      - [TikZ](#tikz)
 
 
 
 # Drawing in LaTeX
 
 
+## TikZ
 
-## tikz
+The [TikZ](https://www.ctan.org/pkg/pgf) package allows very fine control over drawing vector graphics directly in LaTeX. 
 
-The [tikz](https://www.ctan.org/pkg/pgf) package allows very control over drawing vector graphics directly in LaTeX. 
-
-[ // ]: #  " more intro from those who understand how tikz works "
+[ // ]: #  " more intro from those who understand how TikZ works "
 
 ### Examples
 
@@ -41,4 +40,4 @@ The [tikz](https://www.ctan.org/pkg/pgf) package allows very control over drawin
    \end{document}
    ```
 
-​	Note that you can also use other enclosing shapes, e.g. `rectangle` and the tightness of the fitting shape (circle, rectangle, etc.) can also be adjusted by changing the value of `inner sep`. It would be a useful improvement to create the size of the `inner sep` in such a way that it fits the height of the text surrounding it.
+​	Note that you can also use other enclosing shapes, e.g. `rectangle`, and the tightness of the fitting shape (circle, rectangle, etc.) can also be adjusted by changing the value of `inner sep`. It would be a useful improvement to create the size of the `inner sep` in such a way that it fits the height of the text surrounding it.
