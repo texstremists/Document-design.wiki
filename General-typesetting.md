@@ -51,7 +51,7 @@ N.b. This section deals with English typography; in French typography, there is 
 
 ## The issues
 
-The distinction between a period that ends a sentence and one that does not is complex, as far as computers understand it. Document composition system follow some rules of thumb of various refinement to handle the most common occurrences, bot none get it right every time. Consequently, users must be aware of those limitations and fix their system's mistakes. Henceforth, we will focus on LaTeX.
+The distinction between a period that ends a sentence and one that does not is complex, as far as computers understand it. Document composition system follow some rules of thumb of various refinement to handle the most common occurrences, but none get it right every time. Consequently, users must be aware of those limitations and fix their system's mistakes. Henceforth, we will focus on LaTeX.
 
 Whenever LaTeX encounters the combination letter+period+space' (e.g. 'D. '), it proceeds as follows
 1. if the letter is uppercase, the space is set as an inter-word space;
