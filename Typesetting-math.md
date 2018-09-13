@@ -60,8 +60,7 @@ Mathematics spacing is a built-in feature of TeX, so you usually don't have to d
 
 The spacing of mathematical operators (`\sin`,`\cos`, *etc*.) will be automatically managed.  N.b. the set operator '\' has its own macro for proper spacing: cf. `A\backslash B` and `A\setminus B`. For personal operators, using the AMS command `\DeclareMathOperator` will do the job; see the [typeface](https://github.com/texstremists/Document-design/wiki/typesetting-math#typeface) section below for more details.
 
-A specific case is the differential "d", feeding [unending debates](https://tex.stackexchange.com/questions/14821/whats-the-proper-way-to-typeset-a-differential-operator) by itself.
-The ISO recommendation implementation can be found [on the repository](https://github.com/texstremists/Document-design/blob/master/unsorted/differentialSign.tex) in the form of a `\diff` command that will leave a thin space behind and no space after the d letter, typeset upright.
+A specific case is the differential "d", which feeds [unending debates](https://tex.stackexchange.com/questions/14821/whats-the-proper-way-to-typeset-a-differential-operator) by itself and deserves its [own section](https://github.com/texstremists/Document-design/wiki/Typesetting-math#differential-operator-definition) below.
 
 
 # Fractions
