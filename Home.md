@@ -11,6 +11,6 @@ Welcome to the *Document design* wiki!
 - [Drawing](https://github.com/texstremists/Document-design/wiki/Drawing)
 - [Good practices](https://github.com/texstremists/Document-design/wiki/Good-practices)
 - [Presentation slides](https://github.com/texstremists/Document-design/wiki/Presentation-slides)
-- [Bibliography](https://github.com/texstremists/Document-design/wiki/Presentation-slides)
+- [Bibliography](https://github.com/texstremists/Document-design/wiki/Bibliography)
 - [Showcase](https://github.com/texstremists/Document-design/wiki/Showcase)
 
