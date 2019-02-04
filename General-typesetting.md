@@ -1,6 +1,7 @@
 
 **Contents**
 
+   * [Getting help](#getting-help)
    * [General typesetting](#general-typesetting)
       * [Typesetting scientific quantities](#typesetting-scientific-quantities)
       * [Accessing text width in LaTeX](#accessing-text-width-in-latex)
@@ -11,6 +12,9 @@
          * [Alternatives](#alternatives)
       * [Hyphens and dashes](#hyphens-and-dashes)
       * [Quotation marks](#quotation-marks)
+
+# Getting help
+The documentation of a package can be viewed by issuing the `texdoc <packagename>` command (distributed with both MiKTeX and TeXlive) from the terminal. The *TeXstudio* editor can also open it by ctrl-clicking on the package name.
 
 # Typesetting scientific quantities
 This applies to units, numbers and such. The main rules are summarised in the [NIST rules and style conventions](https://physics.nist.gov/cuu/Units/checklist.html).
