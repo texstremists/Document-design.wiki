@@ -1,7 +1,7 @@
 **Contents**
 
    * [Submitting with biblatex](#submitting-with-biblatex)
-
+   * [Adding custom text to a bibliography entry](#custom-entry)
 
 # Submitting with biblatex
 With (natbib+)bibtex, the content of the .bbl file can be copied into the .tex before submission. This prevent any mishap with bibliography compilation.
@@ -37,3 +37,8 @@ To do the same with this combination, use the following code ([source](https://t
 ```
 
 N.b. While this may solve many issues, nothing can be taken for granted regarding a journal's composition system. There is no guessing what may be available and [some](https://publications.agu.org/files/2016/11/AGU-Latex-Instructions.pdf) even forbid the usage of `\newcommand`. See [this answer](https://tex.stackexchange.com/a/12179/162795) for a (seven-year old) explanation.
+
+
+# Adding custom text to a bibliography entry
+
+Some authors' course notes contain additional comments in the references (e.g. why he/she recommends that particular book). It can be achieved by adding the `note = {your note, which can contain e.g. new line (\\) and italic (\textit) type}` line to the bib entry.
