@@ -1,7 +1,7 @@
 **Contents**
 
    * [Submitting with biblatex](#submitting-with-biblatex)
-   * [Adding custom text to a bibliography entry](#custom-entry)
+   * [Adding custom text to a bibliography entry](#adding-custom-text-to-a-bibliography-entry)
 
 # Submitting with biblatex
 With (natbib+)bibtex, the content of the .bbl file can be copied into the .tex before submission. This prevent any mishap with bibliography compilation.
