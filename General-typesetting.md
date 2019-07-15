@@ -3,6 +3,7 @@
 
    * [Getting help](#getting-help)
    * [General typesetting](#general-typesetting)
+	  * [Unbreakable spaces](#unbreakable-spaces)
       * [Typesetting scientific quantities](#typesetting-scientific-quantities)
       * [Accessing text width in LaTeX](#accessing-text-width-in-latex)
       * [Abbreviation spacing issues](#abbreviation-spacing-issues)
@@ -15,6 +16,11 @@
 
 # Getting help
 The documentation of a package can be viewed by issuing the `texdoc <packagename>` command (distributed with both MiKTeX and TeXlive) from the terminal. The *TeXstudio* editor can also open it by ctrl-clicking on the package name.
+
+# Unbreakable spaces
+
+An unbreakable space is a space which cannot be replaced by a line break. The LaTeX command to insert such a space is `~`. Obviously, it is only useful when the preceding and following characters are not spaces: `answer~42` cannot be separated by a line break, whereas `answer ~ 42` can.
+This [TSE answer](https://tex.stackexchange.com/a/15555) provides a good set of rules regarding systematic uses of these spaces.
 
 # Typesetting scientific quantities
 This applies to units, numbers and such. The main rules are summarised in the [NIST rules and style conventions](https://physics.nist.gov/cuu/Units/checklist.html).
