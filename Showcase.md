@@ -10,7 +10,7 @@ This is a list of references of beautiful typesetting from (La)TeX. Contribution
 - [TUG showcase](https://tug.org/texshowcase/)
 - [Humanities books](http://www.tsengbooks.com/)
 - [LaTeX brochure](http://tug.ctan.org/info/latex-brochure/)
-- Aaron Turon's [thesis](https://people.mpi-sws.org/~turon/turon-thesis.pdf)
+- Aaron Turon's [thesis](https://aturon.github.io/academic/turon-thesis.pdf)
 - Nice document about scientific data presentation: parts [1](https://www.doc.govt.nz/documents/science-and-technical/docts32.pdf), [2](https://www.doc.govt.nz/documents/science-and-technical/docts32a.pdf), [3](https://www.doc.govt.nz/documents/science-and-technical/docts32b.pdf) and [4](https://www.doc.govt.nz/documents/science-and-technical/docts32c.pdf)
 - A beautiful, modern-looking [poster](https://doi.org/10.14293/P2199-8442.1.SOP-MATH.JHXASX.v1)
 - A neat template for [Dungeons & Dragons](https://github.com/evanbergeron/DND-5e-LaTeX-Template) books.
