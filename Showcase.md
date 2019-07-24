@@ -15,6 +15,7 @@ This is a list of references of beautiful typesetting from (La)TeX. Contribution
 - A beautiful, modern-looking [poster](https://doi.org/10.14293/P2199-8442.1.SOP-MATH.JHXASX.v1)
 - A neat template for [Dungeons & Dragons](https://github.com/evanbergeron/DND-5e-LaTeX-Template) books.
 - [Titlepage examples](https://ctan.org/pkg/titlepages) by Peter Wilson (and their code)
+- [Text fonts in math mode](http://jf.burnol.free.fr/showcase.html)
 
 # LaTeX's eulogy
 Rational arguments in favour of LaTeX. Many are outdated, so feel free to contribute.
