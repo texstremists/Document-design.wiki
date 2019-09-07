@@ -93,6 +93,10 @@ There are many customisation options detailed in the documentation, mostly about
 See also the `nag` package in the [list of recommended packages](https://github.com/texstremists/Document-design/wiki/Good-practices#no-brainer-packages).
 
 
+# Check for dependencies
+
+The [snapshot](https://ctan.org/pkg/snapshot) package lists the external dependencies (packages, external files) of a LaTeX document.
+
 # Word count
 
 [//]: # This page may not be the right place for this.
