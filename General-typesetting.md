@@ -139,10 +139,16 @@ All of this is illustrated in this [minimal example](https://github.com/texstrem
 # Hyphens and dashes
 
 Put aside bars and swung dash, the hyphen (`-`), en-dash  (`--`) and em-dash  (`---`) should be differentiated and used with care.
-
-[A summary would be welcome]
+Based on a cultural magazine and on a forum discussion among some native speakers (links below), the following is recommended:
+- do not use dashes too often as it disrupts the flow of a sentence
+- the en-dash is used for ranges
+- use either an em-dash or a [space] en-dash [space]. The latter one is more common in German and French, while the former one in American English
+- do not use two em-dashes in the middle of a sentence to insert additional information
+- do not use asymmetric spacing around a dash
+- em-dashes are often used as a pause or a pseudo-comma
 
 Sources:
+- the recommendations above are from [this website](https://themillions.com/2018/01/regarding-the-em-dash.html) and from [this forum discussion](https://news.ycombinator.com/item?id=16088794)
 - shallow but efficient: [wikipedia summary](https://en.wikipedia.org/wiki/Wikipedia:Hyphens_and_dashes) and [stackexchange answer](https://english.stackexchange.com/a/2126) to the general question of use
 - specific case of linking names (e.g. Portevin--Le Châtelier \*wink\*) and compound words: [stackexchange thread](https://tex.stackexchange.com/questions/46216/correct-use-of-hyphen-en-dash-or-em-dash-in-compound-words)
 - exhaustive: [wikipedia page](https://en.wikipedia.org/wiki/Dash#Em_dash) and the excellent [Punctuation Guide](http://www.thepunctuationguide.com/hyphen-and-dashes.html).
